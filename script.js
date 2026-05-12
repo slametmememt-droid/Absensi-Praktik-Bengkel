@@ -1,4 +1,4 @@
-const scriptURL = 'https://script.google.com/macros/s/AKfycbzk8ZJ1zE3F5s_CNt6WPGQvpNSIkoCHwnmCeBv5I2Qs4fnUIrld5FUkZbpPR-JAqHDagw/exec';
+const scriptURL = 'https://script.google.com/macros/s/AKfycbzeXacNi4iUW23rFR4bB9zjlVlIgWu2msfmHG9QiCYJThwy6OCcb3XmVTQLcJ6b8xZ3xw/exec';
 const form = document.getElementById('absensiForm');
 const btn = document.getElementById('btnKirim');
 const pesan = document.getElementById('pesan');
